@@ -1,5 +1,21 @@
 # Wi-Fi Watch для Android
 
+<!-- download-and-share -->
+Wi-Fi Watch: Android Wi-Fi connection diagnostics and local change history. Android 12+; Russian interface.
+
+### Скачать и установить
+
+- **[wifi-watch-0.2.0-debug.apk](https://github.com/Alex-bc21/wifi-watch-android/releases/download/v0.2.0/wifi-watch-0.2.0-debug.apk)**
+
+[Полные исходники](https://github.com/Alex-bc21/wifi-watch-android/releases/download/v0.2.0/wifi-watch-0.2.0-source.zip) · [Все версии и контрольные суммы](https://github.com/Alex-bc21/wifi-watch-android/releases)
+
+Откройте ссылку APK на телефоне, скачайте файл и подтвердите установку средствами Android. Перед установкой проверьте требования и ограничения ниже; новые версии устанавливайте поверх старой с той же подписью, чтобы сохранить настройки.
+
+Это предварительные версии для ознакомления и тестирования. Для скачивания публичных файлов регистрация на GitHub не нужна.
+
+**Поделиться:** отправьте [ссылку на этот проект](https://github.com/Alex-bc21/wifi-watch-android) — здесь будут актуальное описание и ссылки на версии. [Сообщить об ошибке](https://github.com/Alex-bc21/wifi-watch-android/issues).
+<!-- /download-and-share -->
+
 Проверка доступных Android параметров Wi-Fi, сравнение с выбранным эталоном и локальный журнал изменений. Интерфейс на русском языке. Android 12 и новее.
 
 **Статус: экспериментальная версия 0.2.0, debug APK.** Приложение не гарантирует безопасность сети и не является антивирусом. Работа интерфейса и фоновых событий на реальном телефоне ещё требует проверки.
@@ -67,3 +83,4 @@ versionCode увеличен с 1 до 2; applicationId и `local_observations` 
 При отсутствующих Maven-зависимостях offline сборка остановится; разрешение сети для зависимостей не означает принятия SDK лицензии. Если `gradlew.bat` ещё не создан, укажите `-GradleBat` к установленному Gradle 9.5.0. Скрипт не устанавливает APK и не вызывает `adb install`.
 
 Автоматические JVM-тесты проверяют правила и политики. Они не доказывают работу Android callbacks, разрешений, TLS транспорта или фонового исполнения на устройстве. Проведённые проверки и оставшиеся ограничения перечислены в `docs/VERIFICATION.md`. Официальные API и основания решений — в `docs/ANDROID-SOURCES.md`.
+
